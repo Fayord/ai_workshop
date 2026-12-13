@@ -7,12 +7,13 @@ def play():
     position = 0
     stars = set(STAR_POSITIONS)
     moves = 0
+    print("You are @. Pick up every * before your moves run out.")
     while stars and moves < MOVE_BUDGET:
         track = "".join(
             "@" if spot == position else "*" if spot in stars else "."
             for spot in range(TRACK_SIZE)
         )
-        print(f"{track}    {MOVE_BUDGET - moves} moves left")
+        print(f"{track}    {MOVE_BUDGET - moves} moves left    {len(stars)} stars left")
         direction = input("A left, D right, Q quit: ").strip().lower()
         if direction == "q":
             return

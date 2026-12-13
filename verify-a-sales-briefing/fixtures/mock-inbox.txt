@@ -1,0 +1,27 @@
+Subject: [TAATUAWORKSHOPV1MOCK] GrabFood daily sales | 2026-12-08
+WORKSHOP MOCK DATA. Fictional figures for Demo Shop.
+Platform: GrabFood
+Business date: 2026-12-08 (Asia/Bangkok)
+Completed orders: 18
+Gross order sales before platform fees: THB 2,460
+Reference: MOCK-GRAB-1208
+
+---
+
+Subject: [TAATUAWORKSHOPV1MOCK] LINE MAN daily sales | 2026-12-08
+WORKSHOP MOCK DATA. Fictional figures for Demo Shop.
+Platform: LINE MAN
+Business date: 2026-12-08 (Asia/Bangkok)
+Completed orders: 11
+Gross order sales before platform fees: THB 1,540
+Reference: MOCK-LM-1208
+
+---
+
+Subject: [TAATUAWORKSHOPV1MOCK] GrabFood daily sales | 2026-12-09
+WORKSHOP MOCK DATA. Fictional figures for Demo Shop.
+Platform: GrabFood
+Business date: 2026-12-09 (Asia/Bangkok)
+Completed orders: 15
+Gross order sales before platform fees: THB 2,050
+Reference: MOCK-GRAB-1209

@@ -8,7 +8,7 @@ Choose a route below. The core takes three sessions. Start each objective with t
 | 2 | [Build one project feature and verify it](build-a-python-project/) | [Verify a briefing](verify-a-sales-briefing/) and [build a recurring workflow](run-a-recurring-ai-workflow/) |
 | 3 | [Solve a fresh problem](solve-a-fresh-python-problem/) and show your project | [Run and manage your workflow independently](run-a-recurring-ai-workflow/) |
 
-[Set up Python with uv](python-setup.md) to open the [live Python notebook](trace-and-debug-python/live-python.ipynb) in Cursor or JupyterLab. The written objectives and Python files work on their own. For Everyday AI, [download and open the lab](verify-a-sales-briefing/sales-lab.html) in a browser.
+[Set up Python with uv](python-setup.md) to open the [live Python notebook](trace-and-debug-python/live-python.ipynb) in Cursor or JupyterLab. The written objectives and Python files work on their own. For Everyday AI, start with [the first sales prompt](delegate-an-ai-task/) and use the same fictional inbox across all three sessions.
 
 **100%** means you can do the core activities independently. Use workshop notes and Python documentation during independent Python work. Close AI chat and turn off AI code completion for those activities. AI-assisted practice is marked separately.
 

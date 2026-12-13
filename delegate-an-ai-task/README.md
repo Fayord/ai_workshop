@@ -2,18 +2,27 @@
 
 ## Intro & Setup
 
-Open an assistant you can use. Start with fictional information or material you have permission to share. Pick a real task you can describe in one sentence.
+Open an assistant you can use. From the [fictional reports in plain text](../verify-a-sales-briefing/fixtures/mock-inbox.txt), copy only the two emails for **8 December 2026**. You can paste them into chat without connecting an inbox.
 
 ## Example & Use Cases
 
-Suppose you have three meeting notes and need to know what to follow up on. Ask for a table of commitments, owners, deadlines, and the note each came from. Ask the assistant to mark missing details so you know what to ask a person.
+A shop owner wants to know how many orders came in and how much the shop sold across two delivery platforms. The assistant prepares a short table showing where each number came from. The owner checks the numbers before using them.
 
 ## How to Do It
 
-1. Write down the decision or result you want and who will use it.
-2. Give the assistant the material it can use. Name any sources it may search, actions it may take, and actions you want to do yourself.
-3. Specify the output and key checks. Ask it to cite evidence, identify assumptions, and flag missing information.
-4. Open two cited sources and verify the facts. Correct one omission or mistake with a more precise instruction, then reuse the improved prompt on a new example.
+1. Paste this starter prompt into your assistant. Put the two reports below it and run it.
+
+   ```text
+   Prepare a sales briefing for the shop owner for 8 December 2026 (Asia/Bangkok).
+   Use only the fictional reports below. Expect one report from GrabFood and one from LINE MAN.
+   Give one row per platform with completed orders, gross order sales before fees in THB,
+   and the report reference. Match the business date inside each report.
+   Give a combined total only if both sources are present. Flag a missing source and label
+   any known figures as a confirmed subtotal. Return the briefing in this chat for my review.
+   ```
+
+2. Open both source reports. Check that each row uses the right business date and gross-sales field, then add the two order counts yourself. If the result omits a source or uses the wrong field, revise the prompt and run it again.
+3. Explain the instruction you think made the most difference. Keep your prompt for [the missing-report exercise](../verify-a-sales-briefing/).
 
 **125%** Change a constraint mid-task. Ask for a revision and confirm it retains the facts that remain relevant.
 

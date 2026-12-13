@@ -2,18 +2,28 @@
 
 ## Intro & Setup
 
-Use the prompt builder in the [downloadable Everyday AI lab](../verify-a-sales-briefing/sales-lab.html) or write your own prompt. Choose a repeatable task you already do, such as checking for a missing weekly report, preparing meeting follow-ups, or building a short news brief. Pick one source set and one output destination. Start with sample data and inspect what the assistant can access and change.
+Bring your checked prompt from [Verify an AI sales briefing](../verify-a-sales-briefing/). Open the downloaded `sales-lab.html` and select **Your workflow** to use the prompt builder, or copy the card below into your notes. Start with the same fictional reports.
 
 ## Example & Use Cases
 
-Each Monday, a briefing checks for two agreed reports, names anything missing, and links to its sources. You can review the result and follow up yourself.
+Use this card to rehearse a daily briefing. Change the details when you adapt it to your own work.
+
+| Field | Example |
+| --- | --- |
+| Goal | Check the previous business day's delivery sales before deciding what to follow up on. |
+| Approved sources | The GrabFood and LINE MAN reports I paste for that business date. |
+| Trigger and timezone | Manually after the reports arrive, using the Asia/Bangkok business date I specify. |
+| Expected output | A row per platform with completed orders, gross THB and a source reference. Flag missing reports. Give a combined total only when both reports are present. |
+| Destination | This private chat for review. |
+| Verification | Open each cited report. Check the reporting date and gross-sales field. Recalculate the total or confirmed subtotal. |
+| Actions I handle | Decide whether to follow up and contact the platform myself. |
 
 ## How to Do It
 
-1. Write a card with the goal, approved sources, trigger and timezone, expected output, delivery destination, and what you will verify or do yourself.
-2. Run the workflow once manually. Check at least two facts and one missing-input case. Correct the instructions if it guesses.
-3. If your tool supports scheduling and you want an automatic run, set it up with the agreed timezone and destination. Observe one scheduled test, confirm the result, and practice pausing it. A manual workflow is ready once you can repeat it yourself. Automatic scheduling is proven when you have seen it run.
-4. Demonstrate what information the workflow can read, what actions it can take, and where to pause it or revoke access. Explain how you will spot an old, missing, or incorrect result.
+1. Save your card and build a prompt from it. Run it in a fresh chat with the two 8 December reports. Verify two facts and then rehearse with a missing report. Refine the prompt if it guesses or adds incompatible values.
+2. For the independent run, start another fresh chat. Use only the report the instructor hands you, specify its business date, and check whether your card produces the correct figures and missing-source flag. Name a task of your own and say which source, output, and review step you would use.
+3. Inspect the assistant's connected apps or integrations. If one is connected, check the read and write permissions shown by the service and locate where to disconnect or revoke it. For a paste-only run, show which messages you supplied and explain which actions you handled yourself. Prompt instructions guide the assistant. The service's permission settings control its access.
+4. If you choose to schedule a version, use an approved test source and review destination. Observe a scheduled run, check its output, and demonstrate how to pause it. You can complete the workshop with a manual workflow you can repeat yourself.
 
 **125%** Add an exception condition such as reporting only when a source is missing after a cutoff. Test it on both sides of the cutoff.
 

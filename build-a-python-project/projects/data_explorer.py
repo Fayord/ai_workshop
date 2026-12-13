@@ -10,9 +10,10 @@ ORDERS = {
 def show_orders(orders, minimum):
     for name, count in orders.items():
         if count >= minimum:
-            print(f"{name:10} {count:2}  {'#' * count}")
+            print(f"{name:10} {count:6}  {'#' * count}")
 
 
 if __name__ == "__main__":
     print(f"Fictional drinks with at least {MIN_ORDERS} orders")
+    print(f"{'Drink':10} {'Orders':>6}  Each # is one order")
     show_orders(ORDERS, MIN_ORDERS)

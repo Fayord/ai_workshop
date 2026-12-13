@@ -2,30 +2,35 @@
 
 ## Intro & Setup
 
-From this folder run one of these commands. On Windows, use `py -3` in place of `python3`.
+Follow the [Python setup guide](../python-setup.md), then open a terminal at the workshop root. Try the three previews and pick one to change.
 
-| Project | Run | First change |
+| Project | Run on macOS or Linux | What to try |
 | --- | --- | --- |
-| Drawing canvas | `python3 projects/art.py` | Change the brush width. Drag to draw and press C to clear. |
-| Star hunt | `python3 projects/star_hunt.py` | Change the move budget. Use A/D then Enter to move. |
-| Data explorer | `python3 projects/data_explorer.py` | Change the threshold and explain which rows disappear. |
+| Drawing Canvas | `.venv/bin/python build-a-python-project/projects/art.py` | Drag on one side of the center line and see the stroke reflected. Press C or click Clear to start again. |
+| Star Hunt | `.venv/bin/python build-a-python-project/projects/star_hunt.py` | Use A or D, then Enter, to move. Collect every star before you run out of moves. |
+| Data Explorer | `.venv/bin/python build-a-python-project/projects/data_explorer.py` | Run once and spot the two drinks that meet the threshold. Read the order counts alongside the bars. |
 
-The drawing canvas opens its own window. If Tk is unavailable, try one of the terminal projects while you get help with setup.
+On Windows PowerShell, replace `.venv/bin/python` with `.\.venv\Scripts\python.exe` in these commands. If Drawing Canvas cannot import Tk, try either terminal project or follow the [Tk check](../python-setup.md#if-you-get-stuck).
 
 ## Example & Use Cases
 
-A canvas that mirrors each stroke gives you a way to make symmetrical art. A star hunt gives you an adjustable game rule. The data explorer shows how a simple filter helps someone answer a question about a small dataset.
+Drawing Canvas shows how a coordinate rule can make symmetric art. Star Hunt shows how a small change can make the same game easier or harder. Data Explorer shows how a filter changes the answer you get from the same data.
 
 ## How to Do It
 
-1. Try the previews, then pick one or propose your own small project. Write what it takes as input, the rule it follows, and what you see as output.
-2. Make the first change in the table. Run the code before and after. Explain which line changed the result.
-3. Pick one feature to build yourself. Describe two checks before you edit. For example, a new game rule should apply at the target and have no effect everywhere else.
-4. Make the change, run both checks, and add a short note with how to run your project and the next feature you would try.
+Make one change below. Predict what will happen before editing, then restart or rerun the project from the same terminal.
+
+| Project | First edit | Two checks |
+| --- | --- | --- |
+| Drawing Canvas | In `art.py`, change `BRUSH_WIDTH` from 5 to 12. | Both strokes look thicker, and the brush width reads 12. Clear removes the strokes while the center line stays visible. |
+| Star Hunt | In `star_hunt.py`, change `MOVE_BUDGET` from 9 to 6. | Move right every turn. With 6 moves you collect 2 of 3 stars. Set it to 7, restart, and try the same route to collect all 3. |
+| Data Explorer | In `data_explorer.py`, change `MIN_ORDERS` from 12 to 9. | Banana joins Mango and Pineapple because 9 qualifies. Coconut stays hidden because it has only 6 orders. |
+
+Next, pick one new feature. Write the project's input, one rule, and what you expect to see. Choose one normal case and one edge case before editing. Run both checks, and leave a short note on how to run your version and what you would try next.
 
 **Separate AI practice.** After an independent attempt, ask AI for a hint on one specific step or for two tests for your rule. Decide which help to use, run the checks yourself, and explain the change in your own words.
 
-**125%** Add a feature someone can try. Toggle the mirror, add a blocker in Star Hunt, or allow a second filter in the explorer.
+**125%** Add a feature someone can try. Toggle the mirror, add a blocker in Star Hunt, or allow a second filter in Data Explorer.
 
 **150%** Make the project useful or interesting to another person. Save drawings, add multiple levels, or load a CSV. Give them a short test script and improve one thing after watching them try it.
 

@@ -59,7 +59,7 @@
       padding: .55rem .65rem; color: inherit; background: var(--paper);
       border: 1px solid #826d9d; border-radius: .25rem;
     }
-    textarea { width: 100%; min-height: 11rem; margin-bottom: .4rem; }
+    textarea { width: 100%; min-height: 15rem; margin-bottom: .4rem; }
     button {
       width: fit-content; padding: .5rem .9rem; border-radius: .25rem;
       border: 1px solid var(--plum); background: var(--plum); color: var(--paper); cursor: pointer;
@@ -108,9 +108,12 @@
     <h2 id="workflow-title">Build a prompt for your workflow</h2>
     <form id="workflow-form">
       <label>What do you need done?<input name="goal" required placeholder="Check whether our weekly reports arrived"></label>
-      <label>Which sources may it use?<input name="sources" required placeholder="The two reports I provide"></label>
-      <label>When should you run it?<input name="trigger" required placeholder="Mondays at 9:00, Asia/Bangkok"></label>
+      <label>Which sources may it use?<input name="sources" required placeholder="The GrabFood and LINE MAN reports I paste"></label>
+      <label>What starts the run and which timezone applies?<input name="trigger" required placeholder="Manually after reports arrive, Asia/Bangkok"></label>
+      <label>What should it produce?<input name="output" required placeholder="A sales table with source references and missing reports"></label>
+      <label>Where will you review it?<input name="destination" required placeholder="This private chat"></label>
       <label>How will you verify the result?<input name="check" required placeholder="Open each cited report and confirm its date"></label>
+      <label>What will you do yourself?<input name="human" required placeholder="Decide whether to follow up and contact the platform"></label>
       <button type="submit">Build prompt</button>
     </form>
     <div id="prompt-output" hidden>
@@ -212,11 +215,13 @@
     const fields = new FormData(event.currentTarget);
     prompt.value = [
       "Goal: " + fields.get("goal"),
-      "Allowed sources: " + fields.get("sources"),
-      "Run timing: " + fields.get("trigger"),
-      "Output: Give me a short briefing with source references, missing information, and suggested next steps.",
+      "Use only these sources: " + fields.get("sources"),
+      "Trigger and timezone: " + fields.get("trigger"),
+      "Expected output: " + fields.get("output"),
+      "Review destination: " + fields.get("destination"),
       "Verification: " + fields.get("check"),
-      "Keep actions in draft form for my approval."
+      "Actions I will handle: " + fields.get("human"),
+      "Return the briefing for review and leave external actions to me."
     ].join("\n");
     status.textContent = "";
     document.querySelector("#prompt-output").hidden = false;
