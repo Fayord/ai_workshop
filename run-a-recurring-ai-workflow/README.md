@@ -1,36 +1,30 @@
-# Run and manage a recurring AI workflow
+# Day 3 · Take home a reusable AI workflow
 
-## Intro & Setup
+Choose something you expect to do again. Try organizing messages into a plan, comparing two offers or checking a report. Start with your saved request from [Days 1 and 2](../delegate-an-ai-task/README.md).
 
-Bring your checked prompt from [Verify an AI sales briefing](../verify-a-sales-briefing/). Open the downloaded `sales-lab.html` and select **Your workflow** to use the prompt builder, or copy the card below into your notes. Start with the same fictional reports.
+## Make a card you can keep
 
-## Example & Use Cases
+Copy the left column into your notes and fill it in. Here’s one example.
 
-Use this card to rehearse a daily briefing. Change the details when you adapt it to your own work.
-
-| Field | Example |
+| Question | My travel comparison |
 | --- | --- |
-| Goal | Check the previous business day's delivery sales before deciding what to follow up on. |
-| Approved sources | The GrabFood and LINE MAN reports I paste for that business date. |
-| Trigger and timezone | Manually after the reports arrive, using the Asia/Bangkok business date I specify. |
-| Expected output | A row per platform with completed orders, gross THB and a source reference. Flag missing reports. Give a combined total only when both reports are present. |
-| Destination | This private chat for review. |
-| Verification | Open each cited report. Check the reporting date and gross-sales field. Recalculate the total or confirmed subtotal. |
-| Actions I handle | Decide whether to follow up and contact the platform myself. |
+| What do I need? | Choose a return trip that gets me home by 18:00. |
+| Which sources may AI use? | Only the two offers I paste. |
+| When do I run it? | When I have two offers. Use local times in Bangkok. |
+| What should it produce? | Compare fares and arrival times. Cite each offer and flag missing details. |
+| Where will I review it? | In this chat. |
+| How will I check it? | Match the quoted times and prices to both offers. Check the deadline myself. |
+| What do I decide or do? | I choose the trip and handle any booking. |
 
-## How to Do It
+Turn your answers into a short prompt. You can also fill in **Your workflow** in the [sales lab](../verify-a-sales-briefing/README.md) and select **Build prompt**. Save the text in your own notes before closing the page.
 
-1. Save your card and build a prompt from it. Run it in a fresh chat with the two 8 December reports. Verify two facts and then rehearse with a missing report. Refine the prompt if it guesses or adds incompatible values.
-2. For the independent run, start another fresh chat. Use only the report the instructor hands you, specify its business date, and check whether your card produces the correct figures and missing-source flag. Name a task of your own and say which source, output, and review step you would use.
-3. Inspect the assistant's connected apps or integrations. If one is connected, check the read and write permissions shown by the service and locate where to disconnect or revoke it. For a paste-only run, show which messages you supplied and explain which actions you handled yourself. Prompt instructions guide the assistant. The service's permission settings control its access.
-4. If you choose to schedule a version, use an approved test source and review destination. Observe a scheduled run, check its output, and demonstrate how to pause it. You can complete the workshop with a manual workflow you can repeat yourself.
+## Show that it works
 
-**125%** Add an exception condition such as reporting only when a source is missing after a cutoff. Test it on both sides of the cutoff.
+1. Ask the instructor for a new example that fits your task. Predict one result and one thing you need to check. Open a fresh chat and paste your prompt with the new example. Keep the exercise to the supplied text.
+2. Compare two claims to the original lines. Find a detail that’s missing. If the answer guessed, revise your request and try again.
+3. Close chat. Explain your choice, show your evidence and name one decision you kept for yourself. What new information would change your mind?
+4. Keep the prompt, one example and your checklist together. To repeat the task, replace the old input with fresh information and run it yourself.
 
-**150%** Create a second test run with delayed or inconsistent input. Show what reaches you and how you would handle a failed or repeated notification.
+**If chat is unavailable**, exchange your request with the instructor and check their sample answer. Mark the live run as still to do.
 
-## FAQ
-
-**Do I need to connect my email?** You can use a document, a public source, or a manual input when that fits the task. Connect accounts only when the access is useful and you understand what it grants.
-
-**How do I know the schedule works?** See a run happen and verify its result in the intended destination. A manually generated preview verifies the prompt.
+[Back to the daily agenda](../README.md)

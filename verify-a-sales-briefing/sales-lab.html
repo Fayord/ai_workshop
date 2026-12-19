@@ -109,7 +109,7 @@
     <form id="workflow-form">
       <label>What do you need done?<input name="goal" required placeholder="Check whether our weekly reports arrived"></label>
       <label>Which sources may it use?<input name="sources" required placeholder="The GrabFood and LINE MAN reports I paste"></label>
-      <label>What starts the run and which timezone applies?<input name="trigger" required placeholder="Manually after reports arrive, Asia/Bangkok"></label>
+      <label>When will you use it and which timezone applies?<input name="trigger" required placeholder="Manually after reports arrive, Asia/Bangkok"></label>
       <label>What should it produce?<input name="output" required placeholder="A sales table with source references and missing reports"></label>
       <label>Where will you review it?<input name="destination" required placeholder="This private chat"></label>
       <label>How will you verify the result?<input name="check" required placeholder="Open each cited report and confirm its date"></label>
@@ -121,7 +121,7 @@
       <textarea id="prompt" readonly></textarea>
       <button id="copy" type="button">Copy prompt</button>
       <p id="status" role="status"></p>
-      <p>Try one manual run and check the sources before you schedule it.</p>
+      <p>Save the prompt in your notes. Paste it into a fresh chat with your example and check two facts against the sources.</p>
     </div>
   </section>
 </main>
@@ -216,12 +216,12 @@
     prompt.value = [
       "Goal: " + fields.get("goal"),
       "Use only these sources: " + fields.get("sources"),
-      "Trigger and timezone: " + fields.get("trigger"),
+      "When I use this and timezone: " + fields.get("trigger"),
       "Expected output: " + fields.get("output"),
       "Review destination: " + fields.get("destination"),
       "Verification: " + fields.get("check"),
       "Actions I will handle: " + fields.get("human"),
-      "Return the briefing for review and leave external actions to me."
+      "Return the result for review and leave external actions to me."
     ].join("\n");
     status.textContent = "";
     document.querySelector("#prompt-output").hidden = false;

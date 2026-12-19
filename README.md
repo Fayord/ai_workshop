@@ -1,17 +1,21 @@
-# Python & Everyday AI Workshop
+# Python & Everyday AI · Three-day workshop
 
-Choose a route below. The core takes three sessions. Start each objective with the example, do the exercise, and use the FAQ if you get stuck.
+Choose a track. By Day 3 you’ll have a Python project you can change or a prompt you can reuse for an everyday decision. Open this page at the start of each day.
 
-| Session | Python | Everyday AI |
+| Day | Python | Everyday AI |
 | --- | --- | --- |
-| 1 | [Trace and debug Python](trace-and-debug-python/) and [choose a project](build-a-python-project/) | [Delegate an AI task](delegate-an-ai-task/) and [try the sales briefing](verify-a-sales-briefing/) |
-| 2 | [Build one project feature and verify it](build-a-python-project/) | [Verify a briefing](verify-a-sales-briefing/) and [build a recurring workflow](run-a-recurring-ai-workflow/) |
-| 3 | [Solve a fresh problem](solve-a-fresh-python-problem/) and show your project | [Run and manage your workflow independently](run-a-recurring-ai-workflow/) |
+| **1 · Try it** | [Predict and debug two examples](trace-and-debug-python/live-python.ipynb), then [pick a project](build-a-python-project/README.md). | [Turn two messages into a plan and a reply](delegate-an-ai-task/README.md). |
+| **2 · Check it** | [Find a bug](trace-and-debug-python/README.md), then [build and test one feature](build-a-python-project/README.md). | [Compare two offers](delegate-an-ai-task/README.md#day-2-comparison), then [check a sales briefing](verify-a-sales-briefing/README.md). |
+| **3 · Show it** | [Solve a fresh problem](solve-a-fresh-python-problem/README.md) and demonstrate a change to your project. | [Run your own workflow](run-a-recurring-ai-workflow/README.md) on new information and explain your decision. |
 
-[Set up Python with uv](python-setup.md) to open the [live Python notebook](trace-and-debug-python/live-python.ipynb) in Cursor or JupyterLab. The written objectives and Python files work on their own. For Everyday AI, start with [the first sales prompt](delegate-an-ai-task/) and use the same fictional inbox across all three sessions.
+## Before you start
 
-**100%** means you can do the core activities independently. Use workshop notes and Python documentation during independent Python work. Close AI chat and turn off AI code completion for those activities. AI-assisted practice is marked separately.
+- **Python.** [Set up the full folder and Python](python-setup.md). GitHub shows a preview. Run the notebook in Cursor or JupyterLab. If you already have Python 3.10 or newer, you can use the scripts directly. Only the drawing project needs Tk.
+- **Everyday AI.** Open an AI chat and a place to save your prompt. Use the fictional examples in the lessons. You can do the exercises without connecting an inbox. For the offline sales lab, download and extract the whole folder using **Code → Download ZIP**.
 
-**125% and 150%** are optional challenges. Try them when you finish the core early or after the workshop. Find them inside each objective.
+## Think first, AI second
 
-The Python scripts can run with Python 3.10 or newer and use the standard library. The drawing project needs a Python installation with Tk.
+1. **Predict.** Write one sentence about what you expect before opening chat. For independent coding, turn off AI completion too. Notes and documentation are welcome.
+2. **Ask for one thing.** Try “Give me one hint and wait” or “Which detail would change my decision?”
+3. **Check.** Run a test you chose or find the supporting line in the source. A second AI answer alone cannot verify the first.
+4. **Close the chat.** Explain the result in your own words. Change one input and try again. If you can’t explain a step, revisit it before moving on.

@@ -1,6 +1,6 @@
 # Build a Python project you can keep changing
 
-## Intro & Setup
+## Day 1 · Choose a project
 
 Follow the [Python setup guide](../python-setup.md), then open a terminal at the workshop root. Try the three previews and pick one to change.
 
@@ -10,7 +10,7 @@ Follow the [Python setup guide](../python-setup.md), then open a terminal at the
 | Star Hunt | `.venv/bin/python build-a-python-project/projects/star_hunt.py` | Use A or D, then Enter, to move. Collect every star before you run out of moves. |
 | Data Explorer | `.venv/bin/python build-a-python-project/projects/data_explorer.py` | Run once and spot the two drinks that meet the threshold. Read the order counts alongside the bars. |
 
-On Windows PowerShell, replace `.venv/bin/python` with `.\.venv\Scripts\python.exe` in these commands. If Drawing Canvas cannot import Tk, try either terminal project or follow the [Tk check](../python-setup.md#if-you-get-stuck).
+On Windows PowerShell, replace `.venv/bin/python` with `.\.venv\Scripts\python.exe` in these commands. If you already have Python without a workshop environment, use `python3` or `py -3` on Windows instead. If Drawing Canvas cannot import Tk, try either terminal project or follow the [Tk check](../python-setup.md#if-you-get-stuck).
 
 ## Example & Use Cases
 
@@ -26,13 +26,13 @@ Make one change below. Predict what will happen before editing, then restart or 
 | Star Hunt | In `star_hunt.py`, change `MOVE_BUDGET` from 9 to 6. | Move right every turn. With 6 moves you collect 2 of 3 stars. Set it to 7, restart, and try the same route to collect all 3. |
 | Data Explorer | In `data_explorer.py`, change `MIN_ORDERS` from 12 to 9. | Banana joins Mango and Pineapple because 9 qualifies. Coconut stays hidden because it has only 6 orders. |
 
-Next, pick one new feature. Write the project's input, one rule, and what you expect to see. Choose one normal case and one edge case before editing. Run both checks, and leave a short note on how to run your version and what you would try next.
+## Day 2 · Build one feature
 
-**Separate AI practice.** After an independent attempt, ask AI for a hint on one specific step or for two tests for your rule. Decide which help to use, run the checks yourself, and explain the change in your own words.
+Choose a small feature. You could display the number of moves used when Star Hunt ends, add a second ink color to the canvas, or count how many drinks matched the filter. Pick just one.
 
-**125%** Add a feature someone can try. Toggle the mirror, add a blocker in Star Hunt, or allow a second filter in Data Explorer.
+Write the project's input, one rule, and what you expect to see. Choose one normal case and one edge case before editing. Run both checks, and leave a short note on how to run your version and what you would try next.
 
-**150%** Make the project useful or interesting to another person. Save drawings, add multiple levels, or load a CSV. Give them a short test script and improve one thing after watching them try it.
+**Only after trying it yourself**, describe one point where you got stuck. Try “Here is my prediction and what happened. Ask me one debugging question. Don’t write the fix.” Close chat, make the edit yourself and repeat both checks. Save your working file and your run instructions for [Day 3](../solve-a-fresh-python-problem/README.md).
 
 ## FAQ
 

@@ -1,35 +1,52 @@
-# Delegate an everyday task to AI
+# Everyday AI · Make a plan you can check
 
-## Intro & Setup
+Keep this page open beside your chat. All the messages and prices here are fictional. Work on paper if chat is unavailable.
 
-Open an assistant you can use. From the [fictional reports in plain text](../verify-a-sales-briefing/fixtures/mock-inbox.txt), copy only the two emails for **8 December 2026**. You can paste them into chat without connecting an inbox.
+## Day 1 · Plan a trip and draft a reply
 
-## Example & Use Cases
+You’re organizing Saturday morning for two people. **Before opening chat**, write down when you need to leave and one thing you still need to confirm.
 
-A shop owner wants to know how many orders came in and how much the shop sold across two delivery platforms. The assistant prepares a short table showing where each number came from. The owner checks the numbers before using them.
+Copy these messages into chat with the request below.
 
-## How to Do It
+```text
+A · Museum note
+Saturday tour starts at 10:00. Please arrive 15 minutes early at the east gate.
+Allow 35 minutes from the station to the gate. Tickets cost THB 120 per person.
 
-1. Paste this starter prompt into your assistant. Put the two reports below it and run it.
+B · Message from Pim
+I can meet you at the station on Saturday at 09:00.
+Can we have lunch nearby afterwards? I haven't checked the café hours.
+```
 
-   ```text
-   Prepare a sales briefing for the shop owner for 8 December 2026 (Asia/Bangkok).
-   Use only the fictional reports below. Expect one report from GrabFood and one from LINE MAN.
-   Give one row per platform with completed orders, gross order sales before fees in THB,
-   and the report reference. Match the business date inside each report.
-   Give a combined total only if both sources are present. Flag a missing source and label
-   any known figures as a confirmed subtotal. Return the briefing in this chat for my review.
-   ```
+```text
+Using only A and B, summarize our plan in three bullets. Calculate the latest
+time to leave the station and the ticket cost for two. Show the calculation
+and label each fact A or B. Mark anything unknown. Draft a friendly reply
+to Pim in two sentences for me to review. Leave sending to me.
+```
 
-2. Open both source reports. Check that each row uses the right business date and gross-sales field, then add the two order counts yourself. If the result omits a source or uses the wrong field, revise the prompt and run it again.
-3. Explain the instruction you think made the most difference. Keep your prompt for [the missing-report exercise](../verify-a-sales-briefing/).
+1. Check the times backwards from the start of the tour. Check the price yourself. Point to the source of each number.
+2. Read the draft aloud. Remove any promises the messages don’t support. Decide what you would actually say.
+3. Close chat. Explain the plan to someone. If Pim can only meet at 09:20, what needs to change? Work it out before asking for a revision.
 
-**125%** Change a constraint mid-task. Ask for a revision and confirm it retains the facts that remain relevant.
+**Save** your revised request and reply. Underline the words that kept the assistant from guessing. If it guessed anyway, ask it to quote the line that supports the claim.
 
-**150%** Compare two solutions against the same criteria. Explain which task you would delegate to AI and which decision you would keep for yourself.
+## Day 2 comparison
 
-## FAQ
+You need headphones delivered by Friday. Your total budget is THB 1,500. Decide which facts would rule out an offer, then read these two listings.
 
-**Why ask for sources?** A source lets you check a fact and decide whether the assistant interpreted it correctly.
+```text
+A · River Audio
+THB 1,350 plus THB 100 delivery. Guaranteed arrival Thursday.
+Returns within 7 days.
 
-**What if the assistant sounds certain?** Check the original. Ask it which parts were inferred and which were stated in the material.
+B · City Sound
+THB 1,290 including delivery. Ships Wednesday. Arrival date not stated.
+Returns within 14 days.
+```
+
+1. Pick a provisional choice and write down why. Start a fresh chat. Write your own request using **goal → sources → constraints → output → check**.
+2. Ask for a two-row comparison showing delivered price, arrival, returns and evidence from each listing. Ask which facts are still missing and what to ask the seller.
+3. Check both prices and dates. Explain the difference between shipping and arriving. Now suppose B confirms Thursday delivery. Would your choice change? Explain why in your own words.
+
+**Save** the comparison request. Next, apply the same checks to [a shop’s daily sales](../verify-a-sales-briefing/). Return to the [daily agenda](../README.md) when you finish.

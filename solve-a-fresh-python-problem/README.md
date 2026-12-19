@@ -1,4 +1,4 @@
-# Solve a fresh Python problem independently
+# Day 3 · Solve a fresh Python problem independently
 
 ## Intro & Setup
 
@@ -13,11 +13,8 @@ Practice prompt. Given a list of game scores and a threshold, return the number 
 1. Write the inputs, output, and one rule in plain English. Work through an example by hand.
 2. Write the smallest version that solves the example. Run a normal case, an edge case, and a case you make up.
 3. If a check fails, compare your prediction with the value in the program. Explain what you changed and run the checks again.
-4. Explain your solution in a minute, then show one independent project change. Name one time you would ask AI for help and one check you would run before using its answer.
-
-**125%** Ask for one new requirement after your first version works and make it pass without breaking an old example.
-
-**150%** Write and swap a short problem with another learner. Provide an exact input/output contract, normal cases, and edge cases. Review the other person's tests after you both finish.
+4. Explain your solution in a minute, then show one independent project change. Run your own checks before opening AI.
+5. **After the independent work**, ask AI for one extra test without a solution. Predict the result, run the test and explain whether it caught anything new. Close chat and describe how you would make the change again.
 
 ## FAQ
 
