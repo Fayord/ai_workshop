@@ -9,7 +9,8 @@
 Predict first. The small example below groups the ordinary receipts from the full workbook. Copy the box into your usual chat.
 
 ```text
-November limit THB 30000.
+November limit
+THB 30000.
 Ordinary food 6600
 Bus fares 1800
 Rent 6000
@@ -25,9 +26,10 @@ Own wallet transfers
   500 and 1500
 
 Find possible errors.
-Which entries should I check?
-Show net spending and money
-left. State your assumptions.
+Which entries should
+I check? Show net
+spending and money left.
+State your assumptions.
 ```
 
 **Check the records.** The provider confirms one charge under M05. P17 was a screen repair. Both wallets are yours. Update the facts. Check one category and the remaining budget yourself. What would happen if food cost 100 more? Restore the original amount after the test.
@@ -39,20 +41,25 @@ Save the verified amount in Notes. In ChatGPT, press and hold the chat title in 
 Create a private ChatGPT Project if available. Save the following in Project settings or Notes. Use these instructions again on Day 3.
 
 ```text
-Use only my current sources.
-Show the rows behind two facts.
-Show the math. Flag unknowns.
-Recommend an option and explain
-what could change it.
+Use only my current
+sources. Show the rows
+behind two facts.
+Show the math.
+Flag unknowns.
+Recommend an option and
+explain what could
+change it.
 Leave actions to me.
 ```
 
 Start a new chat. Select both Sheets again or paste your instructions, yesterday’s checked amount and this box. Predict the totals before asking.
 
 ```text
-Three people, two nights.
-THB. Room, meals and booking
-fee apply once per group.
+Three people, two
+nights. THB.
+Room, meals and booking
+fee apply once per
+group.
 Rides and activities are
 per person.
 
@@ -69,7 +76,8 @@ Ride 1100, activity 500
 Free cancellation until
 1 May. No refund later.
 
-Compare total and money left.
+Compare total and
+money left.
 What needs confirmation?
 ```
 
@@ -85,12 +93,14 @@ Week 1 / Week 2
 Sales 20000 / 26000
 Discounts 500 / 2200
 Products 9000 / 11500
-Platform fees 2000 / 2400
+Platform fees
+  2000 / 2400
 Ads 500 / unknown
 
 Week 2 had a promotion.
 Should we repeat it?
-Compare after listed costs.
+Compare after listed
+costs.
 ```
 
 Explain the missing evidence. Get the invoice amount from your instructor, replace the unknown and recheck. Close chat. Give your recommendation, two figures and one question you still have.
