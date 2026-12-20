@@ -2,6 +2,8 @@
 
 Choose a track. By Day 3 you’ll have a Python project you can change or a prompt you can reuse for an everyday decision. Open this page at the start of each day.
 
+**Using a phone?** [Follow Everyday AI on iPhone or Android](phone.md) with any text chat. All three days fit on one page.
+
 | Day | Python | Everyday AI |
 | --- | --- | --- |
 | **1 · Try it** | [Predict and debug two examples](trace-and-debug-python/live-python.ipynb), then [pick a project](build-a-python-project/README.md). | [Turn two messages into a plan and a reply](delegate-an-ai-task/README.md). |
