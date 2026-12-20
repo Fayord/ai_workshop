@@ -2,9 +2,11 @@
 
 Open [live-python.ipynb](live-python.ipynb) after [setup](../python-setup.md). Keep [water_view.py](water_view.py) beside it. The diagrams use a short list so you can trace every move. Work through one day at a time. No LeetCode account is required.
 
+**Use the hints in order.** State the rule out loud and solve a tiny example on paper. Try brute force, then open one **Hint** at a time in the notebook. Keep your slow method and test a faster one against it. If the preview shows all hints at once, open the notebook in JupyterLab. For Day 3, save the independent Water attempt before opening the review.
+
 | Day | Water with the instructor | Prices on your own |
 | --- | --- | --- |
-| 1 | Predict a pair, draw the area and implement the full search. Find a counterexample to the two-tallest guess. | One transaction. Show why dates matter. |
+| 1 | Predict a pair, draw the area and implement the full search. Find a counterexample to the two-tallest guess. | Try every legal trade, then compare with a single pass. Show why dates matter. |
 | 2 | Justify skipping pairs. Compare both methods. Draw each depth above solid bars. | Repeat transactions. Test a falling market and two separate rises. |
 | 3 | Request the new constraint. Write a slow baseline, test an edge and explain the faster method. | Add one day of rest after a sale. If ahead, replace the cooldown with a two-trade cap. |
 
