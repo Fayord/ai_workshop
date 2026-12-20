@@ -8,14 +8,16 @@ One question connects both tracks. **What would convince you the answer is right
 
 | Day | Python logic | Everyday AI |
 | --- | --- | --- |
-| 1 | [Move the walls](trace-and-debug-python/live-python.ipynb), search every pair and try one stock trade. | [Build an expense logger](everyday-ai/log.md), then [check a dashboard](everyday-ai/README.md) to find the amount left for a trip. |
-| 2 | Justify a faster search, draw trapped rainwater and try repeated trades in the same notebook. | Compare two family trips with two Google Sheets and saved ChatGPT instructions. Verify a revised fee. |
-| 3 | Solve a fresh Water variation, debug it and attempt a stock cooldown. | Investigate a shop promotion. Brief the owner and show the source of two figures. |
+| 1 | [Move the walls](trace-and-debug-python/live-python.ipynb), try every pair and practice one trade. Save your own tutor. | [Build a transaction logger](everyday-ai/log.md) and check your first receipt. |
+| 2 | Justify a faster search, draw trapped rainwater and try repeated trades. Challenge a tutor’s suggestion. | Reopen the logger, catch a duplicate and verify transfers and refunds. |
+| 3 | Solve an unseen Water task, then practice the stock cooldown with your tutor. | [Create a second skill](everyday-ai/second-skill.md) for a recurring task you choose. Test it in a new chat. |
+
+The daily Python checks last **15, 20 and 30 minutes**. Close the notebook and all AI tools. Your instructor will give you the task when the timer starts.
 
 ## Start here
 
 - **Python** — [Follow the practice map](trace-and-debug-python/README.md). Use the notebook headings **Day 1 | Can you beat your first guess?**, **Day 2 | Which pairs can you safely skip?** and **Day 3 | A new constraint**. Reopen your saved copy each day.
-- **Everyday AI** — [Set up your log](everyday-ai/log.md). [Open the activity guide](everyday-ai/README.md). Download [spending](everyday-ai/01-Spending.xlsx), [trip offers](everyday-ai/02-Family-Trip.xlsx) and [shop report](everyday-ai/03-Shop.xlsx). Import your own copies. All examples are fictional.
+- **Everyday AI** — [Set up your log](everyday-ai/log.md). [Open the activity guide](everyday-ai/README.md). Download [My Log](everyday-ai/My-Log.xlsx) and use your own copy with fictional data.
 - **Phone only** — [Use the pocket guide](phone.md) on iPhone or Android. It includes compact examples for any text assistant, even without a Drive connection.
 
 ## Think first, AI second

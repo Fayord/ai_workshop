@@ -6,7 +6,7 @@ Imagine leaving lunch. You say “Log lunch, 120 baht, Cash.” Your assistant a
 
 ## 1 of 6 · Open your own log
 
-Download [My-Log.xlsx](My-Log.xlsx) with **Download raw file**. In Drive upload it, open with Google Sheets and choose **File → Save as Google Sheets**. Name your restricted copy **My Log**. Open **Setup**. The blank **Log** tab will hold your receipts. Keep the November budget file separate.
+Download [My-Log.xlsx](My-Log.xlsx) with **Download raw file**. In Drive upload it, open with Google Sheets and choose **File → Save as Google Sheets**. Name your restricted copy **My Log**. Open **Setup**. The blank **Log** tab will hold your receipts.
 
 **Phone** · Use an instructor-prepared copy or open the download in the Sheets app. If you only have chat, use Notes as your temporary log and a calculator. Skip to step 3 after three minutes of setup trouble. Mark Sheets as untested.
 
@@ -128,32 +128,6 @@ Read the seven fields aloud. Search Log column A for L01. If already there, stop
 
 Close chat. Reopen your skill, Project, Gem or note in a fresh conversation. Select My Log and retest access, or paste the current fictional rows. **Try L01 again first.** Stop if the assistant proposes saving it twice. Check that B9 still shows 1.
 
-Then give these receipts **one at a time**. Use the same approval and verification steps for each. Substitute your nicknames.
+**Finish Day 1.** Keep your single lunch row, rules and profile. Save the verified total and receipt count. Explain where to find them if you lose the chat. On Day 2, [test the logger](README.md) with new transactions.
 
-```text
-Log B02, 2026-11-01.
-Bus 80 THB, Card.
-Expense, Travel.
-```
-
-```text
-Log T03, 2026-11-01.
-Move 500 THB from Cash
-to my own Card wallet.
-Transfer, Transfer.
-```
-
-Predict B6 and B9. Explain why moving money between your wallets changes only one of these figures. Ask your weekly question for the week beginning 2026-11-01. Point to the receipt IDs behind the answer.
-
-**Try it yourself** · Add a THB 20 lunch refund to Cash with a new ID. Check B6 and B8. For a wallet calculation, set B7 to Cash and inspect B8. Its two SUMIFS formulas filter by wallet and type, then subtract refunds from expenses. To reuse your setup, keep your copy and preferences. Start a clean copy for other data.
-
-**Build one formula** · In blank Setup B17, calculate gross purchases for the wallet named in B7. Enter edit mode in B17 before pasting the formula so it stays in one cell. If your locale uses semicolons, replace the commas. Change B7 and explain the result. After a refund, compare it with B8. Which one answers “How much did I spend after refunds?”
-
-```text
-=SUMIFS(
-Log!G2:G501,
-Log!D2:D501,B7,
-Log!E2:E501,"Expense")
-```
-
-**Done** · You can reopen the rules, show a saved receipt and explain the total. Now audit someone else’s [November spending](README.md) or use the [grouped phone example](../phone.md). Keep your practice receipts out of the trip budget.
+[Phone guide](../phone.md) · [Workshop agenda](../README.md)

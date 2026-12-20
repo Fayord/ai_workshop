@@ -36,6 +36,10 @@ In Windows PowerShell run
 
 Open **trace-and-debug-python → live-python.ipynb**. The helper `water_view.py` must be beside the notebook. Use the table of contents to find the day. Press **Shift+Enter** to run a cell. Stop the server with **Ctrl+C** in your terminal when finished.
 
+## Two spaces for practice and tests
+
+For practice, prepare the notebook and a private note or tutor with the instructions below the sliders. Reopen the tutor in a fresh chat and check that it asks for your attempt. For tests, close the notebook and all chat windows. Use a blank Python file with AI completion off or paper. Keep the first submission separate from later edits.
+
 ## Check before class
 
 - Find **Day 1 | Can you beat your first guess?**. Click the first code cell beginning with `from water_view import explore, show`. Predict the area, press **Shift+Enter** and look for seven positions and a blue rectangle.
