@@ -30,7 +30,7 @@ When must we leave the
 station? Give the ticket
 cost for two.
 Show the math. Flag gaps.
-Draft a short reply to Pim.
+Draft a reply to Pim.
 Leave sending to me.
 ```
 
@@ -42,12 +42,14 @@ Decide which headphones you’d choose first. Then check the assistant’s reaso
 
 ```text
 I need headphones by
-Friday for up to THB 1500.
+Friday. Limit THB 1500.
 A. THB 1350 plus 100
-delivery. Arrives Thursday.
+delivery. Arrives
+Thursday.
 7-day returns.
 B. THB 1290 including
-delivery. Ships Wednesday.
+delivery. Ships
+Wednesday.
 14-day returns.
 
 Use only these offers.
