@@ -1,23 +1,22 @@
-# Python & Everyday AI · Three-day workshop
+# Python & Everyday AI | Three days
 
-Choose a track. By Day 3 you’ll have a Python project you can change or a prompt you can reuse for an everyday decision. Open this page at the start of each day.
+One question connects both tracks. **What would convince you the answer is right?** Save your work each day. You will use it again tomorrow.
 
-**Using a phone?** [Follow Everyday AI on iPhone or Android](phone.md) with any text chat. All three days fit on one page.
-
-| Day | Python | Everyday AI |
+| Day | Python logic | Everyday AI |
 | --- | --- | --- |
-| **1 · Try it** | [Predict and debug two examples](trace-and-debug-python/live-python.ipynb), then [pick a project](build-a-python-project/README.md). | [Turn two messages into a plan and a reply](delegate-an-ai-task/README.md). |
-| **2 · Check it** | [Find a bug](trace-and-debug-python/README.md), then [build and test one feature](build-a-python-project/README.md). | [Compare two offers](delegate-an-ai-task/README.md#day-2-comparison), then [check a sales briefing](verify-a-sales-briefing/README.md). |
-| **3 · Show it** | [Solve a fresh problem](solve-a-fresh-python-problem/README.md) and demonstrate a change to your project. | [Run your own workflow](run-a-recurring-ai-workflow/README.md) on new information and explain your decision. |
+| 1 | [Move the walls](trace-and-debug-python/live-python.ipynb), search every pair and try one stock trade. | [Audit a spending dashboard](everyday-ai/README.md) and find the amount left for a trip. |
+| 2 | Justify a faster search, draw trapped rainwater and try repeated trades in the same notebook. | Compare two family trips with two Google Sheets and saved ChatGPT instructions. Verify a revised fee. |
+| 3 | Solve a fresh Water variation, debug it and attempt a stock cooldown. | Investigate a shop promotion. Brief the owner and show the source of two figures. |
 
-## Before you start
+## Start here
 
-- **Python.** [Set up the full folder and Python](python-setup.md). GitHub shows a preview. Run the notebook in Cursor or JupyterLab. If you already have Python 3.10 or newer, you can use the scripts directly. Only the drawing project needs Tk.
-- **Everyday AI.** Open an AI chat and a place to save your prompt. Use the fictional examples in the lessons. You can do the exercises without connecting an inbox. For the offline sales lab, download and extract the whole folder using **Code → Download ZIP**.
+- **Python** — [Set up the full folder](python-setup.md) and [follow the practice map](trace-and-debug-python/README.md). A GitHub preview cannot run the notebook.
+- **Everyday AI** — [Open the activity guide](everyday-ai/README.md). Download [spending](everyday-ai/01-Spending.xlsx), [trip offers](everyday-ai/02-Family-Trip.xlsx) and [shop report](everyday-ai/03-Shop.xlsx). Import your own copies. All examples are fictional.
+- **Phone only** — [Use the pocket guide](phone.md) on iPhone or Android. It includes compact examples for any text assistant, even without a Drive connection.
 
 ## Think first, AI second
 
-1. **Predict.** Write one sentence about what you expect before opening chat. For independent coding, turn off AI completion too. Notes and documentation are welcome.
-2. **Ask for one thing.** Try “Give me one hint and wait” or “Which detail would change my decision?”
-3. **Check.** Run a test you chose or find the supporting line in the source. A second AI answer alone cannot verify the first.
-4. **Close the chat.** Explain the result in your own words. Change one input and try again. If you can’t explain a step, revisit it before moving on.
+1. Write one prediction and the evidence that would change your mind. For independent code, turn off AI completion too.
+2. Try it. Save the attempt, including wrong answers. Ask for a single hint or a test only after you can name the sticking point.
+3. Check a claim by tracing rows or running a counterexample. Change one input and predict the difference.
+4. Close chat. Explain your decision or rebuild the key step from memory. Keep a note of the help you needed.

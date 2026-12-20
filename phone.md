@@ -1,104 +1,100 @@
 # Everyday AI on your phone
 
-**iPhone or Android · All three days.** Keep this page open in your browser. No laptop, ZIP, file upload or connected inbox needed.
+**iPhone or Android.** Start with a notes app, a calculator and any AI chat. Use only these fictional examples. If switching apps is awkward, read the figures from paper or the instructor’s screen.
 
-1. Open any AI chat you already use, in an app or a second browser tab. If you’re unsure which one to use, ask the instructor for a demonstration.
-2. Make a note called **My AI prompts** in any notes app or on paper. Save the request you want to reuse.
-3. Before each task, predict the answer. Copy one box into chat, or type the key facts in your own words. You can use keyboard dictation if available. Check the numbers before sending.
+**If you have Sheets and ChatGPT**, open your copies in the Sheets app, or use copies prepared by the instructor. In ChatGPT look for Google Drive under Apps or Plugins, review access and select the file in chat. Check the name and one current cell. Follow the [connected steps](everyday-ai/README.md). Use the phone examples below if a feature is missing or you prefer to skip permissions. You can also dictate the amounts.
 
-Use only these fictional examples. If switching apps is awkward, read the exercise from the instructor’s screen and keep your phone on chat.
+## Day 1 | Check the spending
 
-## Day 1 · Plan a morning
-
-When must you leave the station? Work backwards from the tour time. Then try this in chat.
+Predict first. The small example below groups the ordinary receipts from the full workbook. Copy the box into your usual chat.
 
 ```text
-A. Saturday museum tour
-starts at 10:00. Arrive
-15 minutes early at
-the east gate. Walk from
-station takes 35 minutes.
-Tickets THB 120 each.
+November limit THB 30000.
+Ordinary food 6600
+Bus fares 1800
+Rent 6000
+Power 900
+Music M05 300
+Music M05 300
+Film F08 200
+Phone repair P17 1800
+  tagged Food
+Book 500
+Market refund R11 100
+Own wallet transfers
+  500 and 1500
 
-B. Pim can meet me at
-the station at 09:00.
-Lunch after the tour?
-Cafe hours unknown.
-
-Use only A and B.
-When must we leave the
-station? Give the ticket
-cost for two.
-Show the math. Flag gaps.
-Draft a reply to Pim.
-Leave sending to me.
+Find possible errors.
+Which entries should I check?
+Show net spending and money
+left. State your assumptions.
 ```
 
-Check both calculations and the lunch claim. Now ask “What if Pim arrives at 09:20?” Close chat and explain what you would change. Save your best request.
+**Check the records.** The provider confirms one charge under M05. P17 was a screen repair. Both wallets are yours. Update the facts. Check one category and the remaining budget yourself. What would happen if food cost 100 more? Restore the original amount after the test.
 
-## Day 2 · Compare two offers
+Save the verified amount in Notes. In ChatGPT, press and hold the chat title in the sidebar and choose **Pin chat** if available. Otherwise give it a name you can find. Close it and reopen it.
 
-Decide which headphones you’d choose first. Then check the assistant’s reasoning.
+## Day 2 | Choose a family trip
+
+Create a private ChatGPT Project if available. Save the following in Project settings or Notes. Use these instructions again on Day 3.
 
 ```text
-I need headphones by
-Friday. Limit THB 1500.
-A. THB 1350 plus 100
-delivery. Arrives
-Thursday.
-7-day returns.
-B. THB 1290 including
-delivery. Ships
-Wednesday.
-14-day returns.
-
-Use only these offers.
-Compare total prices and
-arrival dates. What needs
-confirmation? Give me one
-question for the seller.
+Use only my current sources.
+Show the rows behind two facts.
+Show the math. Flag unknowns.
+Recommend an option and explain
+what could change it.
+Leave actions to me.
 ```
 
-Which date is a shipping date? Which is an arrival date? Would your choice change if B confirmed Thursday delivery?
-
-**Try the same check for a shop.** Add the figures yourself before asking AI. Each line gives completed orders and gross sales in THB for one business date.
+Start a new chat. Select both Sheets again or paste your instructions, yesterday’s checked amount and this box. Predict the totals before asking.
 
 ```text
-8 Dec GrabFood 18 / 2460
-8 Dec LINE MAN 11 / 1540
-9 Dec GrabFood 15 / 2050
+Three people, two nights.
+THB. Room, meals and booking
+fee apply once per group.
+Rides and activities are
+per person.
 
-Orders / gross THB.
-Use just these figures.
-Expect both platforms
-each day. Show orders and
-gross THB per day. Flag
-missing reports. Give a
-subtotal if incomplete.
+River
+Room 4500, meals 1200
+Fee 300
+Ride 1200, activity 500
+Cancellation unknown
+
+Hills
+Room 5000, meals 1400
+Fee 400
+Ride 1100, activity 500
+Free cancellation until
+1 May. No refund later.
+
+Compare total and money left.
+What needs confirmation?
 ```
 
-Point to the missing report. Explain why missing sales and zero sales mean different things. Check your answer with the instructor.
+**Second quote.** River’s fee is now 1500. Replace 300 in your source. Start a fresh chat. Reselect the files or paste the revised quote, budget and rules. Ask it to read the fee first. Check that it used today’s figure. Save your decision and a question for the hotel.
 
-## Day 3 · Run it yourself
+## Day 3 | Advise a shop
 
-Pick a task you’ll do again. Save a short request in your note. Adapt this starter with your goal and what matters to you.
+Use your saved instructions in a new chat. Work out the known costs before sending this box.
 
 ```text
-Help me decide ___.
-My limit is ___.
-Use only my notes below.
-Give a short answer.
-Show where two facts
-came from. Flag gaps.
-Leave the decision to me.
+Fictional shop, THB
+Week 1 / Week 2
+Sales 20000 / 26000
+Discounts 500 / 2200
+Products 9000 / 11500
+Platform fees 2000 / 2400
+Ads 500 / unknown
 
-My notes: ___
+Week 2 had a promotion.
+Should we repeat it?
+Compare after listed costs.
 ```
 
-1. Ask the instructor for a new example. Start a fresh chat. Fill in the blanks and add the new facts. Read them back before sending.
-2. Check two claims against the original. What’s unknown? If the answer guessed, revise your request and try again.
-3. Put the phone down. Explain your decision and what would change it. Keep a clean copy of your prompt in your note for next time.
+Explain the missing evidence. Get the invoice amount from your instructor, replace the unknown and recheck. Close chat. Give your recommendation, two figures and one question you still have.
 
-**No chat available?** Give the instructor your request out loud. Check their sample reply and correct one mistake. Try the saved prompt in a live chat when you have access.
+**Offline?** Write your request and calculate by hand. Ask the instructor to read a sample answer. Correct it and try the live workflow later.
 
 [Back to the three-day agenda](README.md)

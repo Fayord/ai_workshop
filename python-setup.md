@@ -1,88 +1,45 @@
 # Set up the Python workshop
 
-Start with the full workshop folder. On GitHub, choose **Code → Download ZIP** and extract it, or clone the repo if you already use Git. Open the extracted folder that contains the workshop README. The [live notebook](trace-and-debug-python/live-python.ipynb) links to exercises elsewhere in this folder.
-
-## Choose how to open the notebook
-
-| Use | Best for | Setup tradeoff |
-| --- | --- | --- |
-| **Cursor** | Running notebook cells and then working across Python files. You can jump from an import to its definition, set breakpoints, and run a script in the integrated terminal. | You need Python and Jupyter support in the editor and must select the workshop interpreter and notebook kernel. |
-| **JupyterLab** | Stepping through a lesson, trying small code changes, and seeing results beside the explanation. It is also a fallback if the editor cannot show the notebook. | You start JupyterLab in a terminal and open it in your browser. Move to Cursor when you want to trace code across the project or debug a standalone script. |
-
-Both routes open the same `.ipynb` and can use the same Python environment. A notebook **kernel** is the Python process that runs the cells. [JupyterLab overview](https://jupyterlab.readthedocs.io/en/stable/getting_started/overview.html)
-
-## Create the workshop environment
-
-[Install uv](https://docs.astral.sh/uv/getting-started/installation/) if you do not already have it. Open a terminal in the workshop folder and run these commands on macOS, Linux, or Windows.
+Use **Code → Download ZIP** and extract the folder, or clone it once. A fork is optional. Keep your own copy for edits.
 
 ```sh
-uv --version
+git clone --depth 1 https://github.com/Fayord/ai_workshop.git
+cd ai_workshop
+```
+
+Open a terminal at the folder containing this guide. [Install uv](https://docs.astral.sh/uv/getting-started/installation/) if needed. Prepare the environment before class while online.
+
+```sh
 uv venv --python 3.12
+uv pip install --python .venv jupyterlab ipykernel ipywidgets
 ```
 
-This creates a `.venv` folder for workshop packages. The following setups both install into that folder. [uv environments](https://docs.astral.sh/uv/pip/environments/)
+## Cursor
 
-## Option 1 · Cursor
+Open the whole folder. Enable Python and Jupyter support. Choose **Python: Select Interpreter** from the command palette and select the workshop `.venv`. Open [live-python.ipynb](trace-and-debug-python/live-python.ipynb). In **Select Kernel**, choose the same environment. Turn off AI completion during independent attempts.
 
-1. In Cursor, use **File → Open Folder** and open the full workshop folder. Some versions show the app name **Grok Build**. Open a new window and choose the folder again if you previously opened the notebook on its own.
-2. Open **Extensions** and check that Jupyter and Python language support are enabled. For source navigation, use the Python language support available in Cursor, such as Cursor Pyright. If Jupyter support is unavailable in your installation, use Option 2. [Cursor extensions](https://docs.grok.com/build/agents-window/help/customization/extensions)
-3. In the integrated terminal at the workshop root, install the Python kernel.
+## JupyterLab
 
-   ```sh
-   uv pip install --python .venv ipykernel
-   ```
-
-4. Open the Command Palette and run **Python: Select Interpreter**. Select the Python in `.venv`. Open [live-python.ipynb](trace-and-debug-python/live-python.ipynb) in the Explorer. In the notebook toolbar, choose **Select Kernel → Python Environments** and select the same `.venv`. Use the headings in **Outline**, or scroll to a section.
-5. Read the first exercise, write down your prediction, then select its code cell and press **Shift+Enter**. Look for the result below the cell. If you need to check which Python is running, temporarily enter `import sys; print(sys.executable)` in a new cell. In the integrated terminal, the corresponding commands are:
-
-   ```sh
-   .venv/bin/python -c "import sys; print(sys.executable)"
-   ```
-
-   In Windows PowerShell:
-
-   ```powershell
-   .\.venv\Scripts\python.exe -c "import sys; print(sys.executable)"
-   ```
-
-   Both paths should point into the workshop's `.venv`. Use that Python to run the project commands if your terminal uses a different interpreter by default.
-
-### Try Go to Definition
-
-Beside [debug.py](trace-and-debug-python/debug.py), create a temporary file named `try_navigation.py`. Add these two lines.
-
-```python
-from debug import second_largest
-
-print(second_largest([2, 9, 5]))
-```
-
-Right-click `second_largest` on the import line and choose **Go to Definition**, or place the caret on it and press **F12**. In the tested macOS setup, **⌘-click** on the name also jumped to the function in `debug.py`. Open the whole folder and check that Python language support has finished loading if the editor cannot find the definition. [Code navigation shortcuts](https://code.visualstudio.com/docs/editing/editingevolved#_go-to-definition)
-
-## Option 2 · JupyterLab
-
-From the workshop root, install the browser interface into the same environment.
-
-```sh
-uv pip install --python .venv jupyterlab
-```
-
-On macOS or Linux, start it with:
+From the workshop folder on macOS or Linux run
 
 ```sh
 .venv/bin/python -m jupyterlab
 ```
 
-In Windows PowerShell:
+In Windows PowerShell run
 
 ```powershell
 .\.venv\Scripts\python.exe -m jupyterlab
 ```
 
-Open the local JupyterLab page. In its file browser, open `trace-and-debug-python/live-python.ipynb` and select the Python kernel if prompted. Run the first code cell with **Shift+Enter**. Use JupyterLab's **Table of Contents** to navigate the notebook sections. Stop JupyterLab with **Ctrl+C** in the terminal when finished. [Starting JupyterLab](https://jupyterlab.readthedocs.io/en/stable/getting_started/starting.html)
+Open **trace-and-debug-python → live-python.ipynb**. The helper `water_view.py` must be beside the notebook. Use the table of contents to find the day. Press **Shift+Enter** to run a cell. Stop the server with **Ctrl+C** in your terminal when finished.
 
-## If you get stuck
+## Check before class
 
-- **The notebook is blank in Cursor.** Open a fresh Cursor window on the complete workshop folder, reopen the notebook, and check the kernel. Use JupyterLab if the cell area is still blank.
-- **The handouts do not open.** Check that you extracted the entire workshop folder. If you are reading the notebook on GitHub, open the linked pages there or scroll through the notebook preview.
-- **Drawing Canvas cannot import Tk.** Check Tk in the same Python you use to start the script with `python -c "import tkinter"`. Try Star Hunt or Data Explorer while you get help with the canvas.
+- Predict the area in the first cell. Run it and look for seven lines and a blue rectangle. Run the next cell and drag either handle. The area should change.
+- If widgets do not appear, edit the two indices in `show(heights, 0, 6)` and rerun. In JupyterLab use a fresh kernel after installing packages.
+- If the helper is missing, open the complete extracted folder. If a notebook opens at the repository root, run `%cd trace-and-debug-python` once in a separate cell, then retry the import.
+- If you see “Your turn”, a starter still needs your code. Rerun its definition and check after editing. After a kernel restart, run from the top to restore the helper functions.
+- No kernel available? Draw seven heights on paper and mark each pair. Write the loop and tests, then verify them with the instructor.
+
+[Back to the workshop](README.md)
