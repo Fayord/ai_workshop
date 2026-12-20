@@ -1,5 +1,7 @@
 # Set up the Python workshop
 
+The [Python logic notebook](trace-and-debug-python/live-python.ipynb) covers all three days. The diagrams need the helper file in the same folder.
+
 Use **Code → Download ZIP** and extract the folder, or clone it once. A fork is optional. Keep your own copy for edits.
 
 ```sh
@@ -36,7 +38,8 @@ Open **trace-and-debug-python → live-python.ipynb**. The helper `water_view.py
 
 ## Check before class
 
-- Predict the area in the first cell. Run it and look for seven lines and a blue rectangle. Run the next cell and drag either handle. The area should change.
+- Find **Day 1 | Can you beat your first guess?**. Click the first code cell beginning with `from water_view import explore, show`. Predict the area, press **Shift+Enter** and look for seven positions and a blue rectangle.
+- Click the code cell containing `explore(heights)`, press **Shift+Enter** and drag either handle. The area should change. Stop here for the setup check.
 - If widgets do not appear, edit the two indices in `show(heights, 0, 6)` and rerun. In JupyterLab use a fresh kernel after installing packages.
 - If the helper is missing, open the complete extracted folder. If a notebook opens at the repository root, run `%cd trace-and-debug-python` once in a separate cell, then retry the import.
 - If you see “Your turn”, a starter still needs your code. Rerun its definition and check after editing. After a kernel restart, run from the top to restore the helper functions.

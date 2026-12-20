@@ -1,5 +1,9 @@
 # Python & Everyday AI | Three days
 
+**Python logic for Days 1-3** · [Open the notebook](trace-and-debug-python/live-python.ipynb) · [Set up JupyterLab or Cursor](python-setup.md) · [Everyday AI activities](everyday-ai/README.md)
+
+GitHub shows a preview. To run the lesson, choose **Code → Download ZIP** on the repository home page and extract the whole folder. In JupyterLab or Cursor, open **trace-and-debug-python → live-python.ipynb**. Keep `water_view.py` next to it.
+
 One question connects both tracks. **What would convince you the answer is right?** Save your work each day. You will use it again tomorrow.
 
 | Day | Python logic | Everyday AI |
@@ -10,7 +14,7 @@ One question connects both tracks. **What would convince you the answer is right
 
 ## Start here
 
-- **Python** — [Set up the full folder](python-setup.md) and [follow the practice map](trace-and-debug-python/README.md). A GitHub preview cannot run the notebook.
+- **Python** — [Follow the practice map](trace-and-debug-python/README.md). Use the notebook headings **Day 1 | Can you beat your first guess?**, **Day 2 | Which pairs can you safely skip?** and **Day 3 | A new constraint**. Reopen your saved copy each day.
 - **Everyday AI** — [Open the activity guide](everyday-ai/README.md). Download [spending](everyday-ai/01-Spending.xlsx), [trip offers](everyday-ai/02-Family-Trip.xlsx) and [shop report](everyday-ai/03-Shop.xlsx). Import your own copies. All examples are fictional.
 - **Phone only** — [Use the pocket guide](phone.md) on iPhone or Android. It includes compact examples for any text assistant, even without a Drive connection.
 
