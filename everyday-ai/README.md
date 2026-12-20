@@ -2,7 +2,11 @@
 
 Use your own copy of each fictional file. You make the decision. The assistant helps check the details. Keep personal statements and real customer records out of this exercise.
 
-## Set up once
+## Start with your own expense logger
+
+[Follow six steps on a phone or laptop](log.md). Test access to your practice sheet, answer five questions, save a Log skill and verify your first receipt. Return here to check a separate household budget. Leave the practice rows in My Log.
+
+## Set up the three case studies
 
 1. Download the workbook for the day. If GitHub shows a preview, select **Download raw file**. On a computer, open Google Sheets and use **File → Import → Upload** to create a new spreadsheet. Alternatively upload the workbook to Drive, open with Sheets and choose **File → Save as Google Sheets**. Use short names like `01-Spending`. Keep the files restricted. On a phone, use [the phone guide](../phone.md).
 2. In ChatGPT, find **Google Drive** under **Settings → Apps** or **Plugins**. Choose Connect if available and review the permissions yourself. Skip the connection if you prefer. Start a chat, select Drive from the tools menu or type `@Google Drive` if offered. Select your workshop file by name or paste its Drive link. Ask for the tab name, one receipt ID and the amount on that row. Check them against Sheets.

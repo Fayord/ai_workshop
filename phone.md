@@ -4,9 +4,11 @@
 
 **If you have Sheets and ChatGPT**, open your copies in the Sheets app, or use copies prepared by the instructor. In ChatGPT look for Google Drive under Apps or Plugins, review access and select the file in chat. Check the name and one current cell. Follow the [connected steps](everyday-ai/README.md). Use the phone examples below if a feature is missing or you prefer to skip permissions. You can also dictate the amounts.
 
-## Day 1 | Check the spending
+## Day 1 | Build a log and check the spending
 
-Predict first. The small example below groups the ordinary receipts from the full workbook. Copy the box into your usual chat.
+**Start here** · [Set up your expense logger in six steps](everyday-ai/log.md). Keep your wallet names, save a lunch receipt and try again in a fresh chat. Come back here for the separate November exercise.
+
+**November audit** · Predict first. The small example below groups the ordinary receipts from the full workbook. Copy the box into your usual chat.
 
 ```text
 November limit
